@@ -1,0 +1,1276 @@
+
+--- ERROR DUMP ---
+Name: Error
+Message: Selected hoarding is not available for the chosen dates.
+Stack: Error: Selected hoarding is not available for the chosen dates.
+    at Object.createBooking (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\transaction.service.js:34:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\transaction.controller.js:26:21
+Raw JS: {"stack":"Error: Selected hoarding is not available for the chosen dates.\n    at Object.createBooking (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\transaction.service.js:34:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\transaction.controller.js:26:21","message":"Selected hoarding is not available for the chosen dates.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:18:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:18:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: aborted
+Stack: Error: aborted
+    at abortIncoming (node:_http_server:811:17)
+    at socketOnClose (node:_http_server:805:3)
+    at Socket.emit (node:events:530:35)
+    at TCP.<anonymous> (node:net:346:12)
+Raw JS: {"stack":"Error: aborted\n    at abortIncoming (node:_http_server:811:17)\n    at socketOnClose (node:_http_server:805:3)\n    at Socket.emit (node:events:530:35)\n    at TCP.<anonymous> (node:net:346:12)","message":"aborted","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `42703`. Message: `column "id" does not exist`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Raw query failed. Code: `42703`. Message: `column "id" does not exist`
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.generateResetToken (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\passwordResetService.js:12:19)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:35:5
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column \"id\" does not exist`\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.generateResetToken (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\passwordResetService.js:12:19)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:35:5","message":"\nInvalid `prisma.$queryRaw()` invocation:\n\n\nRaw query failed. Code: `42703`. Message: `column \"id\" does not exist`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: ApiError is not defined
+Stack: ReferenceError: ApiError is not defined
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:24:9
+Raw JS: {"stack":"ReferenceError: ApiError is not defined\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:24:9","message":"ApiError is not defined","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: ApiError is not defined
+Stack: ReferenceError: ApiError is not defined
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:24:9
+Raw JS: {"stack":"ReferenceError: ApiError is not defined\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:24:9","message":"ApiError is not defined","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:12:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:12:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:12:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:12:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:12:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:12:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:12:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:12:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:18)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:18)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:342:13)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)\n    at router (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:60:12)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:342:13)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:12:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:12:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:18)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:18)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create({
+       data: {
+         email: "testcustomer@gmail.com",
+         username: "testcustomer",
+         password: "$2b$08$Ks7nwEdW2RtskYQE.iTb8ON.Q.w/6/9rdtq7oXdu1hw1OWYeLexDm",
+         fullname: "Test Customer",
+         ~~~~~~~~
+         phone_number: "9999999999",
+         role_id: 2,
+     ?   user_id?: Int,
+     ?   is_active?: Boolean,
+     ?   created_at?: DateTime | Null,
+     ?   updated_at?: DateTime | Null,
+     ?   block_remarks?: String | Null,
+     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,
+     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput
+       }
+     })
+
+Unknown argument `fullname`. Available options are marked with ?.
+Stack: PrismaClientValidationError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create({
+       data: {
+         email: "testcustomer@gmail.com",
+         username: "testcustomer",
+         password: "$2b$08$Ks7nwEdW2RtskYQE.iTb8ON.Q.w/6/9rdtq7oXdu1hw1OWYeLexDm",
+         fullname: "Test Customer",
+         ~~~~~~~~
+         phone_number: "9999999999",
+         role_id: 2,
+     ?   user_id?: Int,
+     ?   is_active?: Boolean,
+     ?   created_at?: DateTime | Null,
+     ?   updated_at?: DateTime | Null,
+     ?   block_remarks?: String | Null,
+     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,
+     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput
+       }
+     })
+
+Unknown argument `fullname`. Available options are marked with ?.
+    at wn (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:18)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientValidationError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create({\n       data: {\n         email: \"testcustomer@gmail.com\",\n         username: \"testcustomer\",\n         password: \"$2b$08$Ks7nwEdW2RtskYQE.iTb8ON.Q.w/6/9rdtq7oXdu1hw1OWYeLexDm\",\n         fullname: \"Test Customer\",\n         ~~~~~~~~\n         phone_number: \"9999999999\",\n         role_id: 2,\n     ?   user_id?: Int,\n     ?   is_active?: Boolean,\n     ?   created_at?: DateTime | Null,\n     ?   updated_at?: DateTime | Null,\n     ?   block_remarks?: String | Null,\n     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,\n     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput\n       }\n     })\n\nUnknown argument `fullname`. Available options are marked with ?.\n    at wn (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:29:1363)\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6958)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:18)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create({\n       data: {\n         email: \"testcustomer@gmail.com\",\n         username: \"testcustomer\",\n         password: \"$2b$08$Ks7nwEdW2RtskYQE.iTb8ON.Q.w/6/9rdtq7oXdu1hw1OWYeLexDm\",\n         fullname: \"Test Customer\",\n         ~~~~~~~~\n         phone_number: \"9999999999\",\n         role_id: 2,\n     ?   user_id?: Int,\n     ?   is_active?: Boolean,\n     ?   created_at?: DateTime | Null,\n     ?   updated_at?: DateTime | Null,\n     ?   block_remarks?: String | Null,\n     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,\n     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput\n       }\n     })\n\nUnknown argument `fullname`. Available options are marked with ?.","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create({
+       data: {
+         email: "testcustomer2@gmail.com",
+         username: "testcustomer2",
+         password: "$2b$08$T1iCUZjalcPGqcJTuY8x9OP9dUIADa3VNUvIvTuJmQS/myFtXULHG",
+         fullname: "Test Customer",
+         ~~~~~~~~
+         role_id: 2,
+     ?   user_id?: Int,
+     ?   phone_number?: String | Null,
+     ?   is_active?: Boolean,
+     ?   created_at?: DateTime | Null,
+     ?   updated_at?: DateTime | Null,
+     ?   block_remarks?: String | Null,
+     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,
+     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput
+       }
+     })
+
+Unknown argument `fullname`. Available options are marked with ?.
+Stack: PrismaClientValidationError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:37
+
+  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  12 }
+  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 14 const user = await prisma.users.create({
+       data: {
+         email: "testcustomer2@gmail.com",
+         username: "testcustomer2",
+         password: "$2b$08$T1iCUZjalcPGqcJTuY8x9OP9dUIADa3VNUvIvTuJmQS/myFtXULHG",
+         fullname: "Test Customer",
+         ~~~~~~~~
+         role_id: 2,
+     ?   user_id?: Int,
+     ?   phone_number?: String | Null,
+     ?   is_active?: Boolean,
+     ?   created_at?: DateTime | Null,
+     ?   updated_at?: DateTime | Null,
+     ?   block_remarks?: String | Null,
+     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,
+     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,
+     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput
+       }
+     })
+
+Unknown argument `fullname`. Available options are marked with ?.
+    at wn (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\user.service.js:14:18)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientValidationError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create({\n       data: {\n         email: \"testcustomer2@gmail.com\",\n         username: \"testcustomer2\",\n         password: \"$2b$08$T1iCUZjalcPGqcJTuY8x9OP9dUIADa3VNUvIvTuJmQS/myFtXULHG\",\n         fullname: \"Test Customer\",\n         ~~~~~~~~\n         role_id: 2,\n     ?   user_id?: Int,\n     ?   phone_number?: String | Null,\n     ?   is_active?: Boolean,\n     ?   created_at?: DateTime | Null,\n     ?   updated_at?: DateTime | Null,\n     ?   block_remarks?: String | Null,\n     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,\n     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput\n       }\n     })\n\nUnknown argument `fullname`. Available options are marked with ?.\n    at wn (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:29:1363)\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6958)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:18)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\user.service.js:14:37\n\n  11     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  12 }\n  13 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 14 const user = await prisma.users.create({\n       data: {\n         email: \"testcustomer2@gmail.com\",\n         username: \"testcustomer2\",\n         password: \"$2b$08$T1iCUZjalcPGqcJTuY8x9OP9dUIADa3VNUvIvTuJmQS/myFtXULHG\",\n         fullname: \"Test Customer\",\n         ~~~~~~~~\n         role_id: 2,\n     ?   user_id?: Int,\n     ?   phone_number?: String | Null,\n     ?   is_active?: Boolean,\n     ?   created_at?: DateTime | Null,\n     ?   updated_at?: DateTime | Null,\n     ?   block_remarks?: String | Null,\n     ?   bookings?: BookingUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviews?: ReviewUncheckedCreateNestedManyWithoutUserInput,\n     ?   reviewed_ads?: AdContentImageUncheckedCreateNestedManyWithoutReviewerInput,\n     ?   reports?: ReportUncheckedCreateNestedManyWithoutGeneratorInput\n       }\n     })\n\nUnknown argument `fullname`. Available options are marked with ?.","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:600:14)
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:664:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:600:14)\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:610:14)\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:664:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:13:21
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:600:14)
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:664:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:13:21\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:600:14)\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:610:14)\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:664:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:295:15
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:600:14)
+    at param (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:610:14)
+    at processParams (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\router\index.js:664:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:295:15\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:600:14)\n    at param (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:610:14)\n    at processParams (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\router\\index.js:664:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.booking.findFirst()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\transaction.service.js:94:27
+
+  91 };
+  92 
+  93 const getBookingDetails = async (bookingId, userId) => {
+→ 94     return prisma.booking.findFirst({
+           where: {
+             user_id: 1,
+         +   booking_id: {
+         +     equals: Int | IntFieldRefInput,
+         +     in: Int[] | ListIntFieldRefInput,
+         +     notIn: Int[] | ListIntFieldRefInput,
+         +     lt: Int | IntFieldRefInput,
+         +     lte: Int | IntFieldRefInput,
+         +     gt: Int | IntFieldRefInput,
+         +     gte: Int | IntFieldRefInput,
+         +     not: Int | NestedIntFilter
+         +   }
+           },
+           include: {
+             track_statuses: true,
+             payments: true,
+             ad_images: {
+               orderBy: {
+                 upload_date: "desc"
+               }
+             },
+             reviews: true
+           }
+         })
+
+Argument `booking_id` is missing.
+Stack: PrismaClientValidationError: 
+Invalid `prisma.booking.findFirst()` invocation in
+C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\transaction.service.js:94:27
+
+  91 };
+  92 
+  93 const getBookingDetails = async (bookingId, userId) => {
+→ 94     return prisma.booking.findFirst({
+           where: {
+             user_id: 1,
+         +   booking_id: {
+         +     equals: Int | IntFieldRefInput,
+         +     in: Int[] | ListIntFieldRefInput,
+         +     notIn: Int[] | ListIntFieldRefInput,
+         +     lt: Int | IntFieldRefInput,
+         +     lte: Int | IntFieldRefInput,
+         +     gt: Int | IntFieldRefInput,
+         +     gte: Int | IntFieldRefInput,
+         +     not: Int | NestedIntFilter
+         +   }
+           },
+           include: {
+             track_statuses: true,
+             payments: true,
+             ad_images: {
+               orderBy: {
+                 upload_date: "desc"
+               }
+             },
+             reviews: true
+           }
+         })
+
+Argument `booking_id` is missing.
+    at wn (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\transaction.controller.js:37:21
+Raw JS: {"stack":"PrismaClientValidationError: \nInvalid `prisma.booking.findFirst()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\transaction.service.js:94:27\n\n  91 };\n  92 \n  93 const getBookingDetails = async (bookingId, userId) => {\n→ 94     return prisma.booking.findFirst({\n           where: {\n             user_id: 1,\n         +   booking_id: {\n         +     equals: Int | IntFieldRefInput,\n         +     in: Int[] | ListIntFieldRefInput,\n         +     notIn: Int[] | ListIntFieldRefInput,\n         +     lt: Int | IntFieldRefInput,\n         +     lte: Int | IntFieldRefInput,\n         +     gt: Int | IntFieldRefInput,\n         +     gte: Int | IntFieldRefInput,\n         +     not: Int | NestedIntFilter\n         +   }\n           },\n           include: {\n             track_statuses: true,\n             payments: true,\n             ad_images: {\n               orderBy: {\n                 upload_date: \"desc\"\n               }\n             },\n             reviews: true\n           }\n         })\n\nArgument `booking_id` is missing.\n    at wn (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:29:1363)\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6958)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\transaction.controller.js:37:21","message":"\nInvalid `prisma.booking.findFirst()` invocation in\nC:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\transaction.service.js:94:27\n\n  91 };\n  92 \n  93 const getBookingDetails = async (bookingId, userId) => {\n→ 94     return prisma.booking.findFirst({\n           where: {\n             user_id: 1,\n         +   booking_id: {\n         +     equals: Int | IntFieldRefInput,\n         +     in: Int[] | ListIntFieldRefInput,\n         +     notIn: Int[] | ListIntFieldRefInput,\n         +     lt: Int | IntFieldRefInput,\n         +     lte: Int | IntFieldRefInput,\n         +     gt: Int | IntFieldRefInput,\n         +     gte: Int | IntFieldRefInput,\n         +     not: Int | NestedIntFilter\n         +   }\n           },\n           include: {\n             track_statuses: true,\n             payments: true,\n             ad_images: {\n               orderBy: {\n                 upload_date: \"desc\"\n               }\n             },\n             reviews: true\n           }\n         })\n\nArgument `booking_id` is missing.","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+Stack: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\body-parser\lib\types\json.js:72:19)
+    at C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\BHAVYA\Downloads\frontend_4\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+Raw JS: {"stack":"SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)\n    at JSON.parse (<anonymous>)\n    at parse (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\body-parser\\lib\\types\\json.js:72:19)\n    at C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\body-parser\\lib\\read.js:162:18\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\raw-body\\index.js:238:16)\n    at done (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\raw-body\\index.js:227:7)\n    at IncomingMessage.onEnd (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\node_modules\\raw-body\\index.js:287:7)\n    at IncomingMessage.emit (node:events:518:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)","message":"Expected property name or '}' in JSON at position 1 (line 1 column 2)","statusCode":400,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Selected hoarding is not available for the chosen dates.
+Stack: Error: Selected hoarding is not available for the chosen dates.
+    at Object.createBooking (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\services\transaction.service.js:34:15)
+    at async C:\Users\BHAVYA\Downloads\frontend_4\backend\src\controllers\transaction.controller.js:26:21
+Raw JS: {"stack":"Error: Selected hoarding is not available for the chosen dates.\n    at Object.createBooking (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\services\\transaction.service.js:34:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\controllers\\transaction.controller.js:26:21","message":"Selected hoarding is not available for the chosen dates.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\BHAVYA\Downloads\frontend_4\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\BHAVYA\\Downloads\\frontend_4\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:37
+
+  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  13 }
+  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 15 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:37
+
+  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  13 }
+  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 15 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+    at $n.handleRequestError (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:18)
+    at async C:\Users\sigma\Downloads\ams\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:37\n\n  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  13 }\n  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 15 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`\n    at $n.handleRequestError (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:18)\n    at async C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:37\n\n  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  13 }\n  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 15 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:37
+
+  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  13 }
+  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 15 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.users.create()` invocation in
+C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:37
+
+  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');
+  13 }
+  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);
+→ 15 const user = await prisma.users.create(
+Foreign key constraint violated: `users_role_id_fkey (index)`
+    at $n.handleRequestError (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\sigma\Downloads\ams\frontend_4\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.createUser (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\user.service.js:15:18)
+    at async C:\Users\sigma\Downloads\ams\frontend_4\backend\src\controllers\auth.controller.js:9:18
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.users.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:37\n\n  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  13 }\n  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 15 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`\n    at $n.handleRequestError (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.createUser (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:18)\n    at async C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\controllers\\auth.controller.js:9:18","message":"\nInvalid `prisma.users.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\user.service.js:15:37\n\n  12     throw new ApiError(httpStatus.BAD_REQUEST, 'Username already taken');\n  13 }\n  14 const hashedPassword = await bcrypt.hash(userBody.password, 8);\n→ 15 const user = await prisma.users.create(\nForeign key constraint violated: `users_role_id_fkey (index)`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\auth.service.js:19:15)
+    at async C:\Users\sigma\Downloads\ams\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\auth.service.js:19:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Access denied. This portal is for administrators only. Please use the user login.
+Stack: Error: Access denied. This portal is for administrators only. Please use the user login.
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\frontend_4\backend\src\services\auth.service.js:29:19)
+    at async C:\Users\sigma\Downloads\ams\frontend_4\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Access denied. This portal is for administrators only. Please use the user login.\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\services\\auth.service.js:29:19)\n    at async C:\\Users\\sigma\\Downloads\\ams\\frontend_4\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Access denied. This portal is for administrators only. Please use the user login.","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Access denied. This portal is for administrators only. Please use the user login.
+Stack: Error: Access denied. This portal is for administrators only. Please use the user login.
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:29:19)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Access denied. This portal is for administrators only. Please use the user login.\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:29:19)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Access denied. This portal is for administrators only. Please use the user login.","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:15:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:15:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Access denied. This portal is for administrators only. Please use the user login.
+Stack: Error: Access denied. This portal is for administrators only. Please use the user login.
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:29:19)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Access denied. This portal is for administrators only. Please use the user login.\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:29:19)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Access denied. This portal is for administrators only. Please use the user login.","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.location.create()` invocation in
+C:\Users\sigma\Downloads\ams\backend\src\services\data.service.js:83:56
+
+  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });
+  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });
+  82 
+→ 83 const createLocation = async (data) => prisma.location.create({
+       data: {
+         crossroad_id: "",
+         ~~~~~~~~~~~~
+         crossroad_name: "Vijay Cross Road",
+         address: "",
+         location_name: "Navrangpura",
+         city_id: 7,
+         pricing_premium: 1.3,
+     ?   city?: CityCreateNestedOneWithoutLocationsInput,
+     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput
+       }
+     })
+
+Unknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.
+Stack: PrismaClientValidationError: 
+Invalid `prisma.location.create()` invocation in
+C:\Users\sigma\Downloads\ams\backend\src\services\data.service.js:83:56
+
+  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });
+  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });
+  82 
+→ 83 const createLocation = async (data) => prisma.location.create({
+       data: {
+         crossroad_id: "",
+         ~~~~~~~~~~~~
+         crossroad_name: "Vijay Cross Road",
+         address: "",
+         location_name: "Navrangpura",
+         city_id: 7,
+         pricing_premium: 1.3,
+     ?   city?: CityCreateNestedOneWithoutLocationsInput,
+     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput
+       }
+     })
+
+Unknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.
+    at wn (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+    at $n.handleRequestError (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+    at $n.handleAndLogRequestError (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\sigma\Downloads\ams\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\data.controller.js:76:22
+Raw JS: {"stack":"PrismaClientValidationError: \nInvalid `prisma.location.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\data.service.js:83:56\n\n  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });\n  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });\n  82 \n→ 83 const createLocation = async (data) => prisma.location.create({\n       data: {\n         crossroad_id: \"\",\n         ~~~~~~~~~~~~\n         crossroad_name: \"Vijay Cross Road\",\n         address: \"\",\n         location_name: \"Navrangpura\",\n         city_id: 7,\n         pricing_premium: 1.3,\n     ?   city?: CityCreateNestedOneWithoutLocationsInput,\n     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput\n       }\n     })\n\nUnknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.\n    at wn (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:29:1363)\n    at $n.handleRequestError (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6958)\n    at $n.handleAndLogRequestError (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\data.controller.js:76:22","message":"\nInvalid `prisma.location.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\data.service.js:83:56\n\n  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });\n  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });\n  82 \n→ 83 const createLocation = async (data) => prisma.location.create({\n       data: {\n         crossroad_id: \"\",\n         ~~~~~~~~~~~~\n         crossroad_name: \"Vijay Cross Road\",\n         address: \"\",\n         location_name: \"Navrangpura\",\n         city_id: 7,\n         pricing_premium: 1.3,\n     ?   city?: CityCreateNestedOneWithoutLocationsInput,\n     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput\n       }\n     })\n\nUnknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.location.create()` invocation in
+C:\Users\sigma\Downloads\ams\backend\src\services\data.service.js:83:56
+
+  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });
+  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });
+  82 
+→ 83 const createLocation = async (data) => prisma.location.create({
+       data: {
+         crossroad_id: "",
+         ~~~~~~~~~~~~
+         crossroad_name: "Vijay Cross Road",
+         address: "",
+         location_name: "Navrangpura",
+         city_id: 7,
+         pricing_premium: 1.3,
+     ?   city?: CityCreateNestedOneWithoutLocationsInput,
+     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput
+       }
+     })
+
+Unknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.
+Stack: PrismaClientValidationError: 
+Invalid `prisma.location.create()` invocation in
+C:\Users\sigma\Downloads\ams\backend\src\services\data.service.js:83:56
+
+  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });
+  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });
+  82 
+→ 83 const createLocation = async (data) => prisma.location.create({
+       data: {
+         crossroad_id: "",
+         ~~~~~~~~~~~~
+         crossroad_name: "Vijay Cross Road",
+         address: "",
+         location_name: "Navrangpura",
+         city_id: 7,
+         pricing_premium: 1.3,
+     ?   city?: CityCreateNestedOneWithoutLocationsInput,
+     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput
+       }
+     })
+
+Unknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.
+    at wn (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:29:1363)
+    at $n.handleRequestError (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6958)
+    at $n.handleAndLogRequestError (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async Array.$allOperations (C:\Users\sigma\Downloads\ams\backend\src\services\backup\dbChangeListener.js:12:32)
+    at async l (C:\Users\sigma\Downloads\ams\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\data.controller.js:76:22
+Raw JS: {"stack":"PrismaClientValidationError: \nInvalid `prisma.location.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\data.service.js:83:56\n\n  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });\n  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });\n  82 \n→ 83 const createLocation = async (data) => prisma.location.create({\n       data: {\n         crossroad_id: \"\",\n         ~~~~~~~~~~~~\n         crossroad_name: \"Vijay Cross Road\",\n         address: \"\",\n         location_name: \"Navrangpura\",\n         city_id: 7,\n         pricing_premium: 1.3,\n     ?   city?: CityCreateNestedOneWithoutLocationsInput,\n     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput\n       }\n     })\n\nUnknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.\n    at wn (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:29:1363)\n    at $n.handleRequestError (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6958)\n    at $n.handleAndLogRequestError (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async Array.$allOperations (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\backup\\dbChangeListener.js:12:32)\n    at async l (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\data.controller.js:76:22","message":"\nInvalid `prisma.location.create()` invocation in\nC:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\data.service.js:83:56\n\n  80 const updateCity = async (id, data) => prisma.city.update({ where: { city_id: parseInt(id) }, data });\n  81 const deleteCity = async (id) => prisma.city.delete({ where: { city_id: parseInt(id) } });\n  82 \n→ 83 const createLocation = async (data) => prisma.location.create({\n       data: {\n         crossroad_id: \"\",\n         ~~~~~~~~~~~~\n         crossroad_name: \"Vijay Cross Road\",\n         address: \"\",\n         location_name: \"Navrangpura\",\n         city_id: 7,\n         pricing_premium: 1.3,\n     ?   city?: CityCreateNestedOneWithoutLocationsInput,\n     ?   crossroads?: CrossroadDetailsCreateNestedManyWithoutLocationInput\n       }\n     })\n\nUnknown argument `crossroad_id`. Did you mean `crossroads`? Available options are marked with ?.","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\sigma\Downloads\ams\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Please authenticate
+Stack: Error: Please authenticate
+    at C:\Users\sigma\Downloads\ams\backend\src\middleware\auth.js:39:14
+    at Layer.handleRequest (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\sigma\Downloads\ams\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\sigma\Downloads\ams\backend\node_modules\router\index.js:186:3)
+Raw JS: {"stack":"Error: Please authenticate\n    at C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\middleware\\auth.js:39:14\n    at Layer.handleRequest (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:295:15\n    at processParams (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\sigma\\Downloads\\ams\\backend\\node_modules\\router\\index.js:186:3)","message":"Please authenticate","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: No account found with this email address. Please check and try again.
+Stack: Error: No account found with this email address. Please check and try again.
+    at Object.resetPasswordTokenRequestStrict (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:63:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:35:5
+Raw JS: {"stack":"Error: No account found with this email address. Please check and try again.\n    at Object.resetPasswordTokenRequestStrict (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:63:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:35:5","message":"No account found with this email address. Please check and try again.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: No account found with this email address. Please check and try again.
+Stack: Error: No account found with this email address. Please check and try again.
+    at Object.resetPasswordTokenRequestStrict (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:63:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:35:5
+Raw JS: {"stack":"Error: No account found with this email address. Please check and try again.\n    at Object.resetPasswordTokenRequestStrict (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:63:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:35:5","message":"No account found with this email address. Please check and try again.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: No account found with this email address. Please check and try again.
+Stack: Error: No account found with this email address. Please check and try again.
+    at Object.resetPasswordTokenRequestStrict (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:63:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:35:5
+Raw JS: {"stack":"Error: No account found with this email address. Please check and try again.\n    at Object.resetPasswordTokenRequestStrict (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:63:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:35:5","message":"No account found with this email address. Please check and try again.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: No account found with this email address. Please check and try again.
+Stack: Error: No account found with this email address. Please check and try again.
+    at Object.resetPasswordTokenRequestStrict (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:63:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:35:5
+Raw JS: {"stack":"Error: No account found with this email address. Please check and try again.\n    at Object.resetPasswordTokenRequestStrict (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:63:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:35:5","message":"No account found with this email address. Please check and try again.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\sigma\Downloads\ams\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Selected hoarding is not available for the chosen dates.
+Stack: Error: Selected hoarding is not available for the chosen dates.
+    at Object.createBooking (C:\Users\sigma\Downloads\ams\backend\src\services\transaction.service.js:34:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\transaction.controller.js:26:21
+Raw JS: {"stack":"Error: Selected hoarding is not available for the chosen dates.\n    at Object.createBooking (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\transaction.service.js:34:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\transaction.controller.js:26:21","message":"Selected hoarding is not available for the chosen dates.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\sigma\Downloads\ams\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Forbidden: Admins only
+Stack: Error: Forbidden: Admins only
+    at isAdmin (C:\Users\sigma\Downloads\ams\backend\src\middleware\admin.js:20:25)
+Raw JS: {"stack":"Error: Forbidden: Admins only\n    at isAdmin (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\middleware\\admin.js:20:25)","message":"Forbidden: Admins only","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\sigma\Downloads\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\sigma\Downloads\ams\backend\src\controllers\auth.controller.js:16:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\sigma\\Downloads\\ams\\backend\\src\\controllers\\auth.controller.js:16:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Access denied. Admin accounts must use the Admin Login portal.
+Stack: Error: Access denied. Admin accounts must use the Admin Login portal.
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:32:19)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Access denied. Admin accounts must use the Admin Login portal.\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:32:19)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Access denied. Admin accounts must use the Admin Login portal.","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Email already taken
+Stack: Error: Email already taken
+    at Object.createUser (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\user.service.js:9:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:10:18
+Raw JS: {"stack":"Error: Email already taken\n    at Object.createUser (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\user.service.js:9:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:10:18","message":"Email already taken","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.$executeRaw()` invocation:
+
+
+Raw query failed. Code: `42P01`. Message: `relation "password_reset_tokens" does not exist`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.$executeRaw()` invocation:
+
+
+Raw query failed. Code: `42P01`. Message: `relation "password_reset_tokens" does not exist`
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.generateResetToken (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\passwordResetService.js:24:5)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:36:5
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.$executeRaw()` invocation:\n\n\nRaw query failed. Code: `42P01`. Message: `relation \"password_reset_tokens\" does not exist`\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.generateResetToken (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\passwordResetService.js:24:5)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:36:5","message":"\nInvalid `prisma.$executeRaw()` invocation:\n\n\nRaw query failed. Code: `42P01`. Message: `relation \"password_reset_tokens\" does not exist`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: 
+Invalid `prisma.$executeRaw()` invocation:
+
+
+Raw query failed. Code: `42P01`. Message: `relation "password_reset_tokens" does not exist`
+Stack: PrismaClientKnownRequestError: 
+Invalid `prisma.$executeRaw()` invocation:
+
+
+Raw query failed. Code: `42P01`. Message: `relation "password_reset_tokens" does not exist`
+    at $n.handleRequestError (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:7315)
+    at $n.handleAndLogRequestError (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6623)
+    at $n.request (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:121:6307)
+    at async l (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\node_modules\@prisma\client\runtime\library.js:130:9633)
+    at async Object.generateResetToken (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\passwordResetService.js:24:5)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:36:5
+Raw JS: {"stack":"PrismaClientKnownRequestError: \nInvalid `prisma.$executeRaw()` invocation:\n\n\nRaw query failed. Code: `42P01`. Message: `relation \"password_reset_tokens\" does not exist`\n    at $n.handleRequestError (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:7315)\n    at $n.handleAndLogRequestError (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6623)\n    at $n.request (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:121:6307)\n    at async l (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:9633)\n    at async Object.generateResetToken (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\passwordResetService.js:24:5)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:36:5","message":"\nInvalid `prisma.$executeRaw()` invocation:\n\n\nRaw query failed. Code: `42P01`. Message: `relation \"password_reset_tokens\" does not exist`","statusCode":500,"isOperational":false}
+
+--- ERROR DUMP ---
+Name: Error
+Message: No account found with this email address. Please check and try again.
+Stack: Error: No account found with this email address. Please check and try again.
+    at Object.resetPasswordTokenRequestStrict (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:63:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:36:5
+Raw JS: {"stack":"Error: No account found with this email address. Please check and try again.\n    at Object.resetPasswordTokenRequestStrict (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:63:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:36:5","message":"No account found with this email address. Please check and try again.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Invalid or expired reset link. Please request a new one.
+Stack: Error: Invalid or expired reset link. Please request a new one.
+    at Object.resetPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:75:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:46:5
+Raw JS: {"stack":"Error: Invalid or expired reset link. Please request a new one.\n    at Object.resetPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:75:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:46:5","message":"Invalid or expired reset link. Please request a new one.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Invalid or expired reset link. Please request a new one.
+Stack: Error: Invalid or expired reset link. Please request a new one.
+    at Object.resetPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:75:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:46:5
+Raw JS: {"stack":"Error: Invalid or expired reset link. Please request a new one.\n    at Object.resetPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:75:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:46:5","message":"Invalid or expired reset link. Please request a new one.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Invalid or expired reset link. Please request a new one.
+Stack: Error: Invalid or expired reset link. Please request a new one.
+    at Object.resetPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:75:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:46:5
+Raw JS: {"stack":"Error: Invalid or expired reset link. Please request a new one.\n    at Object.resetPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:75:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:46:5","message":"Invalid or expired reset link. Please request a new one.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Session expired. Please log in again.
+Stack: Error: Session expired. Please log in again.
+    at C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\middleware\auth.js:31:29
+Raw JS: {"stack":"Error: Session expired. Please log in again.\n    at C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\middleware\\auth.js:31:29","message":"Session expired. Please log in again.","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Session expired. Please log in again.
+Stack: Error: Session expired. Please log in again.
+    at C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\middleware\auth.js:31:29
+Raw JS: {"stack":"Error: Session expired. Please log in again.\n    at C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\middleware\\auth.js:31:29","message":"Session expired. Please log in again.","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Access denied. Admin accounts must use the Admin Login portal.
+Stack: Error: Access denied. Admin accounts must use the Admin Login portal.
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:32:19)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Access denied. Admin accounts must use the Admin Login portal.\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:32:19)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Access denied. Admin accounts must use the Admin Login portal.","statusCode":403,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Selected hoarding is not available for the chosen dates.
+Stack: Error: Selected hoarding is not available for the chosen dates.
+    at Object.createBooking (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\transaction.service.js:51:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\transaction.controller.js:26:21
+Raw JS: {"stack":"Error: Selected hoarding is not available for the chosen dates.\n    at Object.createBooking (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\transaction.service.js:51:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\transaction.controller.js:26:21","message":"Selected hoarding is not available for the chosen dates.","statusCode":400,"isOperational":true}
+
+--- ERROR DUMP ---
+Name: Error
+Message: Incorrect email or password
+Stack: Error: Incorrect email or password
+    at Object.loginUserWithEmailAndPassword (C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\services\auth.service.js:22:15)
+    at async C:\Users\BHAVYA\Downloads\ams (2)\ams\backend\src\controllers\auth.controller.js:17:18
+Raw JS: {"stack":"Error: Incorrect email or password\n    at Object.loginUserWithEmailAndPassword (C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\services\\auth.service.js:22:15)\n    at async C:\\Users\\BHAVYA\\Downloads\\ams (2)\\ams\\backend\\src\\controllers\\auth.controller.js:17:18","message":"Incorrect email or password","statusCode":401,"isOperational":true}

@@ -1,0 +1,2 @@
+Path: C:\Users\sigma\Downloads\final_ads\backend\node_modules\joi\lib\index.js
+Version: 17.13.3
