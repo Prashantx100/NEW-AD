@@ -151,6 +151,11 @@ const markPaymentSuccess = catchAsync(async (req, res) => {
     }
 });
 
+const moveBookingToCancellation = catchAsync(async (req, res) => {
+    const result = await adminService.moveBookingToCancellation(req.params.id);
+    res.status(httpStatus.OK).json({ success: true, message: 'Booking moved to refund/cancellation', data: result });
+});
+
 /**
  * Triggers a manual full database backup
  */
@@ -165,14 +170,8 @@ const triggerManualBackup = catchAsync(async (req, res) => {
     });
 });
 
-const getReportHistory = catchAsync(async (req, res) => {
-    const { page, limit } = getPaginationParams(req, 10);
-    const result = await adminService.getReportHistory(page, limit);
-    res.send({ success: true, message: 'Report history fetched', data: result.data, pagination: { total: result.total, page: result.page, limit: result.limit, totalPages: result.totalPages } });
-});
-
 const generateReport = catchAsync(async (req, res) => {
-    const { startDate, endDate, statusFilter } = req.query;
+    const { startDate, endDate, reportType } = req.query;
 
     if (!startDate || !endDate) {
         return res.status(httpStatus.BAD_REQUEST).send({ success: false, message: 'startDate and endDate are required' });
@@ -188,21 +187,8 @@ const generateReport = catchAsync(async (req, res) => {
         return res.status(httpStatus.BAD_REQUEST).send({ success: false, message: 'Start date must be before end date' });
     }
 
-    const report = await adminService.generateReport(startDate, endDate, req.user.sub, statusFilter || null);
+    const report = await adminService.generateReport(startDate, endDate, req.user.sub, reportType || 'consolidated');
     res.status(httpStatus.CREATED).send({ success: true, message: 'Report generated successfully', data: report });
-});
-
-const getReportById = catchAsync(async (req, res) => {
-    const report = await adminService.getReportById(req.params.id);
-    if (!report) {
-        return res.status(httpStatus.NOT_FOUND).send({ success: false, message: 'Report not found' });
-    }
-    res.send({ success: true, message: 'Report fetched', data: report });
-});
-
-const markReportDownloaded = catchAsync(async (req, res) => {
-    await adminService.markReportDownloaded(req.params.id);
-    res.send({ success: true, message: 'Report marked as downloaded' });
 });
 
 module.exports = {
@@ -211,6 +197,6 @@ module.exports = {
     createHoarding, updateHoarding, deleteHoarding, uploadHoardingImage,
     getPendingAdContent, approveAdContent, rejectAdContent,
     getPayments, updateTrackStatus, uploadTrackStatusImage,
-    markPaymentSuccess, triggerManualBackup,
-    getReportHistory, generateReport, getReportById, markReportDownloaded
+    markPaymentSuccess, moveBookingToCancellation, triggerManualBackup,
+    generateReport
 };

@@ -57,12 +57,16 @@ const deleteHoarding = catchAsync(async (req, res) => {
 });
 
 const createCity = catchAsync(async (req, res) => {
-    const city = await dataService.createCity(req.body);
+    const createData = {};
+    if (req.body.city_name !== undefined) createData.city_name = req.body.city_name;
+    if (req.body.is_available !== undefined) createData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
+    const city = await dataService.createCity(createData);
     res.status(httpStatus.CREATED).send({ success: true, message: 'City created', data: city });
 });
 const updateCity = catchAsync(async (req, res) => {
     let updateData = {};
     if (req.body.city_name !== undefined) updateData.city_name = req.body.city_name;
+    if (req.body.is_available !== undefined) updateData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
 
     const city = await dataService.updateCity(req.params.id, updateData);
     res.send({ success: true, message: 'City updated', data: city });
@@ -73,7 +77,12 @@ const deleteCity = catchAsync(async (req, res) => {
 });
 
 const createLocation = catchAsync(async (req, res) => {
-    const location = await dataService.createLocation(req.body);
+    const createData = {};
+    if (req.body.location_name !== undefined) createData.location_name = req.body.location_name;
+    if (req.body.city_id !== undefined) createData.city_id = parseInt(req.body.city_id);
+    if (req.body.pricing_premium !== undefined) createData.pricing_premium = parseFloat(req.body.pricing_premium);
+    if (req.body.is_available !== undefined) createData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
+    const location = await dataService.createLocation(createData);
     res.status(httpStatus.CREATED).send({ success: true, message: 'Location created', data: location });
 });
 const updateLocation = catchAsync(async (req, res) => {
@@ -81,6 +90,7 @@ const updateLocation = catchAsync(async (req, res) => {
     if (req.body.location_name !== undefined) updateData.location_name = req.body.location_name;
     if (req.body.city_id !== undefined) updateData.city_id = parseInt(req.body.city_id);
     if (req.body.pricing_premium !== undefined) updateData.pricing_premium = parseFloat(req.body.pricing_premium);
+    if (req.body.is_available !== undefined) updateData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
 
     const location = await dataService.updateLocation(req.params.id, updateData);
     res.send({ success: true, message: 'Location updated', data: location });
@@ -91,7 +101,12 @@ const deleteLocation = catchAsync(async (req, res) => {
 });
 
 const createCrossroad = catchAsync(async (req, res) => {
-    const crossroad = await dataService.createCrossroad(req.body);
+    const createData = {};
+    if (req.body.crossroad_name !== undefined) createData.crossroad_name = req.body.crossroad_name;
+    if (req.body.address !== undefined) createData.address = req.body.address;
+    if (req.body.location_id !== undefined) createData.location_id = parseInt(req.body.location_id);
+    if (req.body.is_available !== undefined) createData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
+    const crossroad = await dataService.createCrossroad(createData);
     res.status(httpStatus.CREATED).send({ success: true, message: 'Crossroad created', data: crossroad });
 });
 const updateCrossroad = catchAsync(async (req, res) => {
@@ -99,6 +114,7 @@ const updateCrossroad = catchAsync(async (req, res) => {
     if (req.body.crossroad_name !== undefined) updateData.crossroad_name = req.body.crossroad_name;
     if (req.body.address !== undefined) updateData.address = req.body.address;
     if (req.body.location_id !== undefined) updateData.location_id = parseInt(req.body.location_id);
+    if (req.body.is_available !== undefined) updateData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
 
     const crossroad = await dataService.updateCrossroad(req.params.id, updateData);
     res.send({ success: true, message: 'Crossroad updated', data: crossroad });
@@ -109,11 +125,17 @@ const deleteCrossroad = catchAsync(async (req, res) => {
 });
 
 const createSize = catchAsync(async (req, res) => {
-    const size = await dataService.createSize(req.body);
+    const createData = {};
+    if (req.body.name !== undefined) createData.name = req.body.name;
+    if (req.body.is_available !== undefined) createData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
+    const size = await dataService.createSize(createData);
     res.status(httpStatus.CREATED).send({ success: true, message: 'Size created', data: size });
 });
 const updateSize = catchAsync(async (req, res) => {
-    const size = await dataService.updateSize(req.params.id, req.body);
+    const updateData = {};
+    if (req.body.name !== undefined) updateData.name = req.body.name;
+    if (req.body.is_available !== undefined) updateData.is_available = req.body.is_available === 'true' || req.body.is_available === true;
+    const size = await dataService.updateSize(req.params.id, updateData);
     res.send({ success: true, message: 'Size updated', data: size });
 });
 const deleteSize = catchAsync(async (req, res) => {

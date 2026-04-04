@@ -108,6 +108,13 @@ const updatePaymentStatus = async (updateBody, userId) => {
             }
         });
 
+        if (transactionStatus === 'failed') {
+            await tx.trackStatus.updateMany({
+                where: { booking_id: parseInt(booking_id) },
+                data: { status: 'cancelled' }
+            });
+        }
+
         return updatedPayment;
     });
 

@@ -46,10 +46,6 @@ const trackBookingStatus = catchAsync(async (req, res) => {
     res.send({ success: true, message: 'Booking tracking status', data: status });
 });
 
-const cancelBooking = catchAsync(async (req, res) => {
-    const booking = await transactionService.cancelBooking(req.params.id, req.user.sub);
-    res.send({ success: true, message: 'Booking cancelled successfully', data: booking });
-});
 
 const createPayment = catchAsync(async (req, res) => {
     const payment = await transactionService.createPayment(req.body, req.user.sub);
@@ -85,8 +81,17 @@ const checkAvailability = catchAsync(async (req, res) => {
     res.send({ success: true, data: result });
 });
 
+const getAvailabilityOverview = catchAsync(async (req, res) => {
+    const { start_date, end_date } = req.query;
+    if (!start_date || !end_date) {
+        throw new ApiError(httpStatus.BAD_REQUEST, 'Missing required query parameters: start_date, end_date');
+    }
+    const unavailableHoardingIds = await transactionService.getUnavailableHoardingIds(start_date, end_date);
+    res.send({ success: true, data: { unavailableHoardingIds } });
+});
+
 module.exports = {
-    createBooking, getBookings, getBookingDetails, trackBookingStatus, cancelBooking,
+    createBooking, getBookings, getBookingDetails, trackBookingStatus,
     createPayment, createReview, uploadAdContent, getAdContentImages,
-    checkAvailability
+    checkAvailability, getAvailabilityOverview
 };

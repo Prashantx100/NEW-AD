@@ -6,12 +6,12 @@ const upload = require('../utils/fileUpload');
 
 const router = express.Router();
 
-router.get('/availability-check', auth(), transactionController.checkAvailability);
+router.get('/availability-check', transactionController.checkAvailability);
+router.get('/availability-overview', transactionController.getAvailabilityOverview);
 router.post('/bookings', auth(), transactionController.createBooking);
 router.get('/bookings', auth(), transactionController.getBookings);
 router.get('/bookings/:id', auth(), transactionController.getBookingDetails);
 router.get('/bookings/:id/track', auth(), transactionController.trackBookingStatus);
-router.put('/bookings/:id/cancel', auth(), transactionController.cancelBooking);
 
 router.post('/ad-content/upload', auth(), upload.single('image'), transactionController.uploadAdContent);
 router.get('/ad-content/:booking_id', auth(), transactionController.getAdContentImages);

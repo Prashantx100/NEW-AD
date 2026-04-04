@@ -121,36 +121,6 @@ const trackBookingStatus = async (bookingId, userId) => {
     });
 };
 
-const cancelBooking = async (bookingId, userId) => {
-    const booking = await prisma.booking.findUnique({
-        where: { booking_id: parseInt(bookingId), user_id: userId }
-    });
-
-    if (!booking) {
-        throw new ApiError(httpStatus.NOT_FOUND, 'Booking not found');
-    }
-
-    const now = new Date();
-    const bookingCreatedAt = new Date(booking.booking_date);
-    const hoursSinceCreation = (now - bookingCreatedAt) / (1000 * 60 * 60);
-
-    if (hoursSinceCreation > 48) {
-        throw new ApiError(
-            httpStatus.BAD_REQUEST,
-            'Cancellations are only allowed within 48 hours of booking creation.'
-        );
-    }
-
-    await prisma.trackStatus.updateMany({
-        where: { booking_id: booking.booking_id },
-        data: { status: 'cancelled' }
-    });
-
-    return prisma.booking.update({
-        where: { booking_id: booking.booking_id },
-        data: { payment_status: 'pending' }
-    });
-};
 
 const createPayment = async (paymentBody, userId) => {
     return prisma.payment.create({
@@ -254,8 +224,31 @@ const checkAvailability = async (hoarding_id, start_date, end_date) => {
     };
 };
 
+const getUnavailableHoardingIds = async (start_date, end_date) => {
+    const start = new Date(start_date);
+    const end = new Date(end_date);
+
+    const conflictingBookings = await prisma.booking.findMany({
+        where: {
+            start_date: { lte: end },
+            end_date: { gte: start },
+        },
+        select: {
+            track_statuses: {
+                select: { hoarding_id: true }
+            }
+        }
+    });
+
+    const hoardingIds = conflictingBookings.flatMap((booking) =>
+        booking.track_statuses.map((status) => status.hoarding_id)
+    );
+
+    return [...new Set(hoardingIds)];
+};
+
 module.exports = {
-    createBooking, getBookings, getBookingDetails, trackBookingStatus, cancelBooking,
+    createBooking, getBookings, getBookingDetails, trackBookingStatus,
     createPayment, createReview, saveAdContentImage, getAdContentImages,
-    checkAvailability
+    checkAvailability, getUnavailableHoardingIds
 };

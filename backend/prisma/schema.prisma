@@ -58,15 +58,15 @@ model Users {
   bookings      Booking[]
   reviews       Review[]
   reviewed_ads  AdContentImage[]
-  reports       Report[]
 
   @@map("users")
 }
 
 model City {
-  city_id   Int        @id @default(autoincrement())
-  city_name String     @unique @db.VarChar(100)
-  locations Location[]
+  city_id      Int        @id @default(autoincrement())
+  city_name    String     @unique @db.VarChar(100)
+  is_available Boolean    @default(true)
+  locations    Location[]
 
   @@map("city")
 }
@@ -76,6 +76,7 @@ model Location {
   location_name   String             @db.VarChar(100)
   city_id         Int?
   pricing_premium Decimal?           @default(0.00) @db.Decimal(5, 2)
+  is_available    Boolean            @default(true)
   city            City?              @relation(fields: [city_id], references: [city_id])
   crossroads      CrossroadDetails[]
 
@@ -87,6 +88,7 @@ model CrossroadDetails {
   crossroad_name String     @db.VarChar(100)
   address        String
   location_id    Int?
+  is_available   Boolean    @default(true)
   location       Location?  @relation(fields: [location_id], references: [location_id])
   hoardings      Hoarding[]
 
@@ -94,9 +96,10 @@ model CrossroadDetails {
 }
 
 model Size {
-  size_id   Int        @id @default(autoincrement())
-  name      String     @db.VarChar(50)
-  hoardings Hoarding[]
+  size_id      Int        @id @default(autoincrement())
+  name         String     @db.VarChar(50)
+  is_available Boolean    @default(true)
+  hoardings    Hoarding[]
 
   @@map("size")
 }
@@ -199,20 +202,6 @@ model BackupLog {
   @@map("backup_logs")
 }
 
-model Report {
-  id           Int       @id @default(autoincrement())
-  generatedBy  Int
-  startDate    DateTime  @db.Date
-  endDate      DateTime  @db.Date
-  generatedAt  DateTime  @default(now())
-  reportData   Json
-  downloadedAt DateTime?
-
-  generator    Users     @relation(fields: [generatedBy], references: [user_id])
-
-  @@map("report")
-}
-
 model PasswordResetToken {
   id         Int      @id @default(autoincrement())
   user_id    Int
@@ -223,4 +212,3 @@ model PasswordResetToken {
 
   @@map("password_reset_tokens")
 }
-

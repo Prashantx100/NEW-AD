@@ -18,6 +18,7 @@ router.post('/backup-now', adminController.triggerManualBackup);
 router.get('/bookings', adminController.getBookings);
 router.patch('/bookings/:id/status', adminController.updateBookingStatus);
 router.patch('/bookings/:id/payment-success', adminController.markPaymentSuccess);
+router.patch('/bookings/:id/cancel-payment', adminController.moveBookingToCancellation);
 
 router.post('/hoardings', upload.single('image'), adminController.createHoarding);
 router.put('/hoardings/:id', upload.single('image'), adminController.updateHoarding);
@@ -42,9 +43,6 @@ const reportRateLimiter = rateLimit({
     keyGenerator: (req) => req.user.sub
 });
 
-router.get('/reports/history', adminController.getReportHistory);
 router.get('/reports/generate', reportRateLimiter, adminController.generateReport);
-router.get('/reports/:id', adminController.getReportById);
-router.patch('/reports/:id/downloaded', adminController.markReportDownloaded);
 
 module.exports = router;

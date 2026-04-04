@@ -6,7 +6,9 @@ const ensureBookingPaid = async (bookingId) => {
         where: { booking_id: parseInt(bookingId) },
         include: { payments: true }
     });
-    const isPaid = booking && booking.payments.some(p => p.transaction_status === 'success' || p.transaction_status === 'Success');
+    const isPaid = booking && booking.payments.some((payment) => (
+        payment.transaction_status === 'success' || payment.transaction_status === 'Success'
+    ));
     if (!isPaid) {
 
     }
@@ -20,6 +22,37 @@ const paginate = async (model, query, page, limit) => {
         model.count(countArgs)
     ]);
     return { data, total, page, limit, totalPages: Math.ceil(total / limit) };
+};
+
+const MS_IN_DAY = 24 * 60 * 60 * 1000;
+
+const toNumber = (value) => parseFloat(value || 0);
+
+const formatCurrency = (value) => Math.round(toNumber(value) * 100) / 100;
+
+const normalizeDateRange = (startDate, endDate) => {
+    const start = new Date(startDate);
+    start.setHours(0, 0, 0, 0);
+
+    const end = new Date(endDate);
+    end.setHours(23, 59, 59, 999);
+
+    return { start, end };
+};
+
+const calculateGrowthRate = (currentValue, previousValue) => {
+    if (previousValue > 0) {
+        return ((currentValue - previousValue) / previousValue) * 100;
+    }
+    return currentValue > 0 ? 100 : 0;
+};
+
+const resolveBookingStatus = (trackStatuses = []) => {
+    if (!trackStatuses.length) return 'pending';
+    if (trackStatuses.some((track) => track.status === 'cancelled')) return 'cancelled';
+    if (trackStatuses.every((track) => track.status === 'completed')) return 'completed';
+    if (trackStatuses.some((track) => track.status === 'active')) return 'active';
+    return 'pending';
 };
 
 const getUsers = async (page = 1, limit = 100) => {
@@ -45,7 +78,7 @@ const updateUserStatus = async (userId, isActive, blockRemarks) => {
     if (!activeBool && blockRemarks) {
         updateData.block_remarks = blockRemarks;
     } else if (activeBool) {
-        updateData.block_remarks = null; // Clear remarks if re-activating
+        updateData.block_remarks = null;
     }
 
     try {
@@ -57,7 +90,6 @@ const updateUserStatus = async (userId, isActive, blockRemarks) => {
 
         return updated;
     } catch (err) {
-
         throw err;
     }
 };
@@ -87,16 +119,7 @@ const getBookings = async (page = 1, limit = 100) => {
     return paginate(prisma.booking, query, page, limit);
 };
 
-// No booking status field exists in pdf, tracking status does. Payments have status.
-// Wait, the PDF says: "PATCH /api/admin/bookings/:id/status Update booking status"
-// Booking doesn't have status field?
-// PDF schema: BOOKING: booking_id, user_id, start_date, end_date, total_amount, booking_date
-// TRACK_STATUS: tracking_id, booking_id, hoarding_id, status** ('pending', 'active', 'completed', 'cancelled')
-// Update booking status might mean track_status. Let's update track_status or add a generic status to booking.
-// But schema is strictly defined. I will update all track_statuses for that booking.
-
 const updateBookingStatus = async (bookingId, status) => {
-    // Assuming status modifies all track_statuses under this booking
     return prisma.trackStatus.updateMany({
         where: { booking_id: parseInt(bookingId) },
         data: { status }
@@ -121,13 +144,24 @@ const approveAdContent = async (imageId, adminId) => {
         data: { admin_approval_status: 'approved', admin_id_reviewer: adminId }
     });
 
-    // Send image-approved email (non-blocking)
     try {
         const booking = await prisma.booking.findUnique({
             where: { booking_id: image.booking_id },
             include: {
                 user: { select: { email: true, username: true } },
-                track_statuses: { include: { hoarding: { include: { crossroad: { include: { location: { include: { city: true } } } } } } } }
+                track_statuses: {
+                    include: {
+                        hoarding: {
+                            include: {
+                                crossroad: {
+                                    include: {
+                                        location: { include: { city: true } }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
             }
         });
         const ts = booking?.track_statuses?.[0];
@@ -158,7 +192,6 @@ const rejectAdContent = async (imageId, adminId, reason) => {
         data: { admin_approval_status: 'rejected', admin_id_reviewer: adminId, rejection_reason: reason }
     });
 
-    // Send image-rejected email (non-blocking)
     try {
         const booking = await prisma.booking.findUnique({
             where: { booking_id: image.booking_id },
@@ -192,7 +225,6 @@ const updateTrackStatus = async (trackingId, status) => {
         data: { status }
     });
 
-    // Send emails based on new status (non-blocking)
     if (status === 'active' || status === 'completed') {
         try {
             const track = await prisma.trackStatus.findUnique({
@@ -200,10 +232,18 @@ const updateTrackStatus = async (trackingId, status) => {
                 include: {
                     booking: {
                         include: {
-                            user: { select: { email: true, username: true } },
+                            user: { select: { email: true, username: true } }
                         }
                     },
-                    hoarding: { include: { crossroad: { include: { location: { include: { city: true } } } } } }
+                    hoarding: {
+                        include: {
+                            crossroad: {
+                                include: {
+                                    location: { include: { city: true } }
+                                }
+                            }
+                        }
+                    }
                 }
             });
             const booking = track?.booking;
@@ -240,24 +280,28 @@ const uploadTrackStatusImage = async (trackingId, imageUrl) => {
         data: { live_image_url: imageUrl, status: 'active' }
     });
 
-    // Send hoarding-live email (non-blocking)
     try {
-        console.log(`[Email] Fetching booking data for track #${trackingId} to send Hoarding Live email...`);
         const fullTrack = await prisma.trackStatus.findUnique({
             where: { tracking_id: parseInt(trackingId) },
             include: {
                 booking: {
                     include: { user: { select: { email: true, username: true } } }
                 },
-                hoarding: { include: { crossroad: { include: { location: { include: { city: true } } } } } }
+                hoarding: {
+                    include: {
+                        crossroad: {
+                            include: {
+                                location: { include: { city: true } }
+                            }
+                        }
+                    }
+                }
             }
         });
         const booking = fullTrack?.booking;
         const location = fullTrack?.hoarding?.crossroad
             ? `${fullTrack.hoarding.crossroad.crossroad_name}, ${fullTrack.hoarding.crossroad.location?.city?.city_name || ''}`
             : 'N/A';
-
-        console.log(`[Email] Booking user email: ${booking?.user?.email || 'NOT FOUND'}`);
 
         if (booking?.user?.email) {
             sendHoardingLive(booking.user.email, {
@@ -268,7 +312,7 @@ const uploadTrackStatusImage = async (trackingId, imageUrl) => {
                 endDate: booking.end_date?.toLocaleDateString('en-IN') || 'N/A'
             });
         } else {
-            console.warn('[Email] Hoarding live email skipped — no user email found for booking');
+            console.warn('[Email] Hoarding live email skipped - no user email found for booking');
         }
     } catch (emailErr) {
         console.error('[Email] Hoarding live email error:', emailErr.message, emailErr.stack);
@@ -285,197 +329,311 @@ const markPaymentSuccess = async (bookingId) => {
             where: { payment_id: existingPayment.payment_id },
             data: { transaction_status: 'success' }
         });
-    } else {
-        const booking = await prisma.booking.findUnique({ where: { booking_id: bId } });
-        return prisma.payment.create({
-            data: {
-                booking_id: bId,
-                amount_paid: booking ? booking.total_amount : 0,
-                payment_method: 'Manual Admin Approval',
-                transaction_id: 'MANUAL-' + Date.now().toString(),
-                transaction_status: 'success'
-            }
-        });
-    }
-};
-
-const getReportHistory = async (page = 1, limit = 10) => {
-    return paginate(prisma.report, {
-        orderBy: { generatedAt: 'desc' },
-        include: { generator: { select: { username: true } } }
-    }, page, limit);
-};
-
-const generateReport = async (startDate, endDate, adminId, statusFilter = null) => {
-    const start = new Date(startDate);
-    const end = new Date(endDate);
-    const msInDay = 24 * 60 * 60 * 1000;
-    const durationDays = Math.round((end - start) / msInDay) + 1;
-
-    const prevStart = new Date(start.getTime() - (durationDays * msInDay));
-    const prevEnd = new Date(start.getTime() - msInDay); // day before current start
-    prevEnd.setHours(23, 59, 59, 999);
-
-    const dateFilter = { gte: start, lte: end };
-    const prevDateFilter = { gte: prevStart, lte: prevEnd };
-
-    // Build booking where clause — apply statusFilter if provided
-    const bookingWhere = { booking_date: dateFilter };
-    if (statusFilter && statusFilter !== 'all') {
-        bookingWhere.track_statuses = { some: { status: statusFilter } };
     }
 
-    // Revenue
-    const revenueCurrent = await prisma.booking.aggregate({
-        _sum: { total_amount: true },
-        where: bookingWhere
+    const booking = await prisma.booking.findUnique({ where: { booking_id: bId } });
+    return prisma.payment.create({
+        data: {
+            booking_id: bId,
+            amount_paid: booking ? booking.total_amount : 0,
+            payment_method: 'Manual Admin Approval',
+            transaction_id: `MANUAL-${Date.now()}`,
+            transaction_status: 'success'
+        }
     });
-    const revenuePrev = await prisma.booking.aggregate({
-        _sum: { total_amount: true },
-        where: { booking_date: prevDateFilter }
-    });
+};
 
-    const totalRevenue = parseFloat(revenueCurrent._sum.total_amount || 0);
-    const prevTotalRevenue = parseFloat(revenuePrev._sum.total_amount || 0);
-    const avgDailyRevenue = totalRevenue / durationDays;
+const moveBookingToCancellation = async (bookingId) => {
+    const bId = parseInt(bookingId);
+    const existingPayment = await prisma.payment.findFirst({ where: { booking_id: bId } });
 
-    const completedBookings = await prisma.booking.findMany({
-        where: bookingWhere,
-        include: { track_statuses: { include: { hoarding: { include: { crossroad: true, size: true } } } } }
-    });
-
-    const hoardingRevenueMap = {};
-    completedBookings.forEach(b => {
-        b.track_statuses.forEach(ts => {
-            if (ts.hoarding) {
-                const h = ts.hoarding;
-                const name = `${h.crossroad?.crossroad_name || 'Unknown'} - ${h.size?.name || 'UnknownSize'}`;
-                if (!hoardingRevenueMap[name]) hoardingRevenueMap[name] = 0;
-                hoardingRevenueMap[name] += parseFloat(h.rate || 0);
-            }
+    await prisma.$transaction(async (tx) => {
+        await tx.booking.update({
+            where: { booking_id: bId },
+            data: { payment_status: 'cancelled' }
         });
-    });
 
-    const topProducts = Object.entries(hoardingRevenueMap)
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 5)
-        .map(([name, revenue]) => ({ name, revenue }));
+        await tx.trackStatus.updateMany({
+            where: { booking_id: bId },
+            data: { status: 'cancelled' }
+        });
 
-    // Customers
-    const newCustomers = await prisma.users.count({
-        where: { created_at: dateFilter, role_id: 2 } // 2 = customer
-    });
-
-    const returningCustomers = await prisma.booking.groupBy({
-        by: ['user_id'],
-        where: { booking_date: dateFilter }
-    });
-
-    const customerSpendMap = {};
-    completedBookings.forEach(b => {
-        if (b.user_id) {
-            if (!customerSpendMap[b.user_id]) customerSpendMap[b.user_id] = 0;
-            customerSpendMap[b.user_id] += parseFloat(b.total_amount || 0);
+        if (existingPayment) {
+            await tx.payment.update({
+                where: { payment_id: existingPayment.payment_id },
+                data: { transaction_status: 'refunded' }
+            });
         }
     });
 
-    const topCustomerIds = Object.keys(customerSpendMap).sort((a, b) => customerSpendMap[b] - customerSpendMap[a]).slice(0, 5);
-    const topUsers = await prisma.users.findMany({
-        where: { user_id: { in: topCustomerIds.map(Number) } },
+    return { booking_id: bId, payment_status: 'cancelled' };
+};
+
+const generateReport = async (startDate, endDate, adminId, reportType = 'consolidated') => {
+    const { start, end } = normalizeDateRange(startDate, endDate);
+    const durationDays = Math.max(1, Math.round((end.getTime() - start.getTime()) / MS_IN_DAY) + 1);
+    const prevStart = new Date(start.getTime() - (durationDays * MS_IN_DAY));
+    const prevEnd = new Date(start.getTime() - 1);
+    const dateFilter = { gte: start, lte: end };
+    const prevDateFilter = { gte: prevStart, lte: prevEnd };
+
+    const bookingWhere = { booking_date: dateFilter };
+    const prevBookingWhere = { booking_date: prevDateFilter };
+
+    const bookingInclude = {
+        user: { select: { user_id: true, username: true, email: true, created_at: true } },
+        payments: true,
+        ad_images: true,
+        reviews: { select: { rating: true } },
+        track_statuses: {
+            include: {
+                hoarding: {
+                    include: {
+                        size: true,
+                        crossroad: {
+                            include: {
+                                location: {
+                                    include: {
+                                        city: true
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    };
+
+    const [currentBookings, previousBookings, newCustomers] = await Promise.all([
+        prisma.booking.findMany({ where: bookingWhere, include: bookingInclude, orderBy: { booking_date: 'desc' } }),
+        prisma.booking.findMany({ where: prevBookingWhere, include: { payments: true } }),
+        prisma.users.count({ where: { created_at: dateFilter, role_id: 2 } })
+    ]);
+
+    const totalRevenue = formatCurrency(currentBookings.reduce((sum, booking) => sum + toNumber(booking.total_amount), 0));
+    const prevTotalRevenue = formatCurrency(previousBookings.reduce((sum, booking) => sum + toNumber(booking.total_amount), 0));
+    const collectedRevenue = formatCurrency(currentBookings.reduce((sum, booking) => (
+        sum + booking.payments.reduce((paymentSum, payment) => (
+            payment.transaction_status === 'success' ? paymentSum + toNumber(payment.amount_paid) : paymentSum
+        ), 0)
+    ), 0));
+    const outstandingRevenue = formatCurrency(Math.max(totalRevenue - collectedRevenue, 0));
+    const avgDailyRevenue = durationDays > 0 ? formatCurrency(totalRevenue / durationDays) : 0;
+    const growthRate = calculateGrowthRate(totalRevenue, prevTotalRevenue);
+
+    const bookingStatusBreakdown = { pending: 0, active: 0, completed: 0, cancelled: 0 };
+    const customerSpendMap = {};
+    const customerBookingMap = {};
+    const cityPerformanceMap = {};
+    const hoardingPerformanceMap = {};
+    let pendingCreativeCount = 0;
+    let approvedCreativeCount = 0;
+    let rejectedCreativeCount = 0;
+    let bookingsWithoutCreative = 0;
+    let totalReviewScore = 0;
+    let ratedBookingCount = 0;
+
+    currentBookings.forEach((booking) => {
+        const bookingAmount = toNumber(booking.total_amount);
+        const bookingStatus = resolveBookingStatus(booking.track_statuses);
+        bookingStatusBreakdown[bookingStatus] += 1;
+
+        if (booking.user_id) {
+            customerSpendMap[booking.user_id] = (customerSpendMap[booking.user_id] || 0) + bookingAmount;
+            customerBookingMap[booking.user_id] = (customerBookingMap[booking.user_id] || 0) + 1;
+        }
+
+        const latestCreative = [...booking.ad_images]
+            .sort((a, b) => new Date(b.upload_date || 0) - new Date(a.upload_date || 0))[0];
+
+        if (!latestCreative) {
+            bookingsWithoutCreative += 1;
+        } else if (latestCreative.admin_approval_status === 'approved') {
+            approvedCreativeCount += 1;
+        } else if (latestCreative.admin_approval_status === 'rejected') {
+            rejectedCreativeCount += 1;
+        } else {
+            pendingCreativeCount += 1;
+        }
+
+        const reviewRatings = booking.reviews
+            .map((review) => review.rating)
+            .filter((rating) => typeof rating === 'number');
+
+        if (reviewRatings.length) {
+            totalReviewScore += reviewRatings.reduce((sum, rating) => sum + rating, 0) / reviewRatings.length;
+            ratedBookingCount += 1;
+        }
+
+        const trackCount = booking.track_statuses.length || 1;
+        const bookingShare = bookingAmount / trackCount;
+
+        booking.track_statuses.forEach((track) => {
+            const hoarding = track.hoarding;
+            const crossroad = hoarding?.crossroad;
+            const location = crossroad?.location;
+            const city = location?.city;
+            const cityKey = city?.city_name || 'Unknown City';
+
+            if (!cityPerformanceMap[cityKey]) {
+                cityPerformanceMap[cityKey] = { city: cityKey, revenue: 0, bookings: 0 };
+            }
+            cityPerformanceMap[cityKey].revenue += bookingShare;
+            cityPerformanceMap[cityKey].bookings += 1;
+
+            const hoardingLabel = hoarding
+                ? `${crossroad?.crossroad_name || 'Unknown Crossroad'} | ${hoarding.size?.name || 'Unknown Size'} | ${hoarding.side || 'n/a'}`
+                : 'Unassigned Hoarding';
+
+            if (!hoardingPerformanceMap[hoardingLabel]) {
+                hoardingPerformanceMap[hoardingLabel] = {
+                    name: hoardingLabel,
+                    revenue: 0,
+                    bookings: 0,
+                    completedCampaigns: 0,
+                    city: cityKey
+                };
+            }
+            hoardingPerformanceMap[hoardingLabel].revenue += bookingShare;
+            hoardingPerformanceMap[hoardingLabel].bookings += 1;
+            if (track.status === 'completed') {
+                hoardingPerformanceMap[hoardingLabel].completedCampaigns += 1;
+            }
+        });
+    });
+
+    const topCustomersList = await prisma.users.findMany({
+        where: { user_id: { in: Object.keys(customerSpendMap).map(Number) } },
         select: { user_id: true, username: true }
-    });
-    const topCustomersList = topUsers.map(u => ({
-        name: u.username,
-        spend: customerSpendMap[u.user_id]
-    })).sort((a, b) => b.spend - a.spend);
+    }).then((users) => (
+        users
+            .map((user) => ({
+                name: user.username,
+                spend: formatCurrency(customerSpendMap[user.user_id] || 0),
+                bookings: customerBookingMap[user.user_id] || 0
+            }))
+            .sort((a, b) => b.spend - a.spend)
+            .slice(0, 5)
+    ));
 
-    // Orders
-    const totalOrders = completedBookings.length;
-    let pendingCount = 0, completedCount = 0, cancelledCount = 0;
+    const topCities = Object.values(cityPerformanceMap)
+        .map((entry) => ({ ...entry, revenue: formatCurrency(entry.revenue) }))
+        .sort((a, b) => b.revenue - a.revenue)
+        .slice(0, 5);
 
-    completedBookings.forEach(b => {
-        const hasCompleted = b.track_statuses.some(ts => ts.status === 'completed');
-        const hasCancelled = b.track_statuses.some(ts => ts.status === 'cancelled');
-        if (hasCancelled) cancelledCount++;
-        else if (hasCompleted) completedCount++;
-        else pendingCount++;
-    });
+    const hoardingPerformance = Object.values(hoardingPerformanceMap)
+        .map((entry) => ({ ...entry, revenue: formatCurrency(entry.revenue) }));
 
-    const averageOrderValue = totalOrders > 0 ? (totalRevenue / totalOrders) : 0;
+    const topHoardings = hoardingPerformance
+        .slice()
+        .sort((a, b) => b.revenue - a.revenue)
+        .slice(0, 5);
 
-    // Health Summary
-    let growthRate = 0;
-    if (prevTotalRevenue > 0) {
-        growthRate = ((totalRevenue - prevTotalRevenue) / prevTotalRevenue) * 100;
-    } else if (totalRevenue > 0) {
-        growthRate = 100;
+    const leastPerformingHoarding = hoardingPerformance
+        .slice()
+        .sort((a, b) => a.revenue - b.revenue)[0] || null;
+
+    const totalOrders = currentBookings.length;
+    const averageOrderValue = totalOrders > 0 ? formatCurrency(totalRevenue / totalOrders) : 0;
+    const activeCustomers = Object.keys(customerBookingMap).length;
+    const repeatCustomers = Object.values(customerBookingMap).filter((count) => count > 1).length;
+    const averageReviewRating = ratedBookingCount > 0 ? Math.round((totalReviewScore / ratedBookingCount) * 10) / 10 : 0;
+    const cancellationRate = totalOrders > 0 ? (bookingStatusBreakdown.cancelled / totalOrders) * 100 : 0;
+    const collectionRate = totalRevenue > 0 ? (collectedRevenue / totalRevenue) * 100 : 0;
+    const creativeApprovalRate = totalOrders > 0 ? (approvedCreativeCount / totalOrders) * 100 : 0;
+
+    let healthRating = 'Good';
+    if (growthRate < 0 || cancellationRate > 20 || collectionRate < 70) {
+        healthRating = 'Needs Attention';
+    } else if (growthRate < 5 || cancellationRate > 10 || collectionRate < 85) {
+        healthRating = 'Average';
     }
 
-    const cancellationRate = totalOrders > 0 ? (cancelledCount / totalOrders) * 100 : 0;
-
-    let healthRating = '🟢 Good';
-    if (growthRate < 0 || cancellationRate > 20) healthRating = '🔴 Needs Attention';
-    else if (growthRate < 5 || cancellationRate > 10) healthRating = '🟡 Average';
-
     const reportData = {
+        meta: {
+            companyName: 'Adrenaline ADS',
+            reportType,
+            generatedAt: new Date().toISOString(),
+            period: {
+                start: start.toISOString(),
+                end: end.toISOString(),
+                days: durationDays
+            }
+        },
+        summary: {
+            totalRevenue,
+            collectedRevenue,
+            outstandingRevenue,
+            totalBookings: totalOrders,
+            activeCustomers,
+            averageReviewRating
+        },
         revenue: {
             total: totalRevenue,
+            collected: collectedRevenue,
+            outstanding: outstandingRevenue,
             avgDaily: avgDailyRevenue,
-            topProducts,
-            growthVsPrev: growthRate
+            avgPerBooking: averageOrderValue,
+            growthVsPrev: growthRate,
+            previousPeriodTotal: prevTotalRevenue
         },
         customers: {
             newCount: newCustomers,
-            orderingCount: returningCustomers.length,
+            orderingCount: activeCustomers,
+            repeatCount: repeatCustomers,
             topCustomers: topCustomersList
         },
         orders: {
             total: totalOrders,
-            breakdown: { completed: completedCount, pending: pendingCount, cancelled: cancelledCount },
+            breakdown: bookingStatusBreakdown,
             avgOrderValue: averageOrderValue
         },
         products: {
-            mostOrdered: topProducts.length > 0 ? topProducts[0].name : 'N/A',
-            leastOrdered: topProducts.length > 0 ? Object.entries(hoardingRevenueMap).sort((a, b) => a[1] - b[1])[0][0] : 'N/A'
+            mostOrdered: topHoardings[0]?.name || 'N/A',
+            leastOrdered: leastPerformingHoarding?.name || 'N/A',
+            topHoardings
+        },
+        locations: {
+            topCities,
+            totalCitiesCovered: Object.keys(cityPerformanceMap).length,
+            totalHoardingsUsed: Object.keys(hoardingPerformanceMap).length
+        },
+        creatives: {
+            approved: approvedCreativeCount,
+            pending: pendingCreativeCount,
+            rejected: rejectedCreativeCount,
+            missing: bookingsWithoutCreative,
+            approvalRate: creativeApprovalRate
         },
         healthSummary: {
             growthRate,
             cancellationRate,
-            rating: healthRating
+            collectionRate,
+            rating: healthRating,
+            attentionPoints: [
+                outstandingRevenue > 0 ? `${outstandingRevenue.toFixed(2)} remains uncollected` : null,
+                pendingCreativeCount > 0 ? `${pendingCreativeCount} campaign creatives still need review` : null,
+                bookingsWithoutCreative > 0 ? `${bookingsWithoutCreative} bookings have no uploaded creative` : null
+            ].filter(Boolean)
         }
     };
 
-    const report = await prisma.report.create({
-        data: {
-            generatedBy: parseInt(adminId),
-            startDate: start,
-            endDate: end,
-            reportData: reportData
-        }
-    });
-
-    return report;
-};
-
-const getReportById = async (reportId) => {
-    return prisma.report.findUnique({
-        where: { id: parseInt(reportId) },
-        include: { generator: { select: { username: true } } }
-    });
-};
-
-const markReportDownloaded = async (reportId) => {
-    return prisma.report.update({
-        where: { id: parseInt(reportId) },
-        data: { downloadedAt: new Date() }
-    });
+    return reportData;
 };
 
 module.exports = {
-    getUsers, updateUserStatus,
-    getBookings, updateBookingStatus,
-    getPendingAdContent, approveAdContent, rejectAdContent,
-    getPayments, updateTrackStatus, uploadTrackStatusImage,
+    getUsers,
+    updateUserStatus,
+    getBookings,
+    updateBookingStatus,
+    getPendingAdContent,
+    approveAdContent,
+    rejectAdContent,
+    getPayments,
+    updateTrackStatus,
+    uploadTrackStatusImage,
     markPaymentSuccess,
-    getReportHistory, generateReport, getReportById, markReportDownloaded
+    moveBookingToCancellation,
+    generateReport
 };
